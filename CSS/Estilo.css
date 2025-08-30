@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playwrite+AU+QLD:wght@100..400&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: "Lora", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+.navbar{
+    display: flex;
+    flex-flow: row wrap;
+    height: 90px;
+    background: rgba(35, 103, 139, 0.751);
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    width: 100%;
+}
+
+.logo{
+    flex: 50%;
+    margin-left: 10%;
+    /*border: 1px solid red;*/
+    text-align: left;
+}
+
+.logo h1{
+    font-family: "Playwrite AU QLD", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    color: #180f4A;
+}
+
+.menu{
+    flex: 40%;
+    /*border: 1px solid green;*/
+    text-align: right;
+    padding: 10px;
+}
+
+.menu a{
+    color: #180f4A;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 20px 16px;
+}
+
+.menu a:hover{
+    color: #ff2978;
+    border-top: 4px solid #180f4A;
+}
+
+#botao{
+    background: #180f4A;
+    padding: 5px 20px;
+    color: white;
+    border-radius: 5px;
+    margin-right: 10%;
+    margin-left: 5%;
+}
+
+#botao:hover{
+    border: none;
+    color: #ff2978;
+}
+
+.header{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    padding-top: 100px;
+}
+
+.headline{
+    margin-left: 10%;
+    flex: 40%;
+    /* border: 1px solid black; */
+}
+
+.headline h2{
+    font-weight: 900;
+    font-size: 20px;
+    color: #180f4A;
+    padding: 0;
+    margin: 0;
+}
+
+.headline p{
+    color: purple;
+    text-align: left;
+}
+
+.img-headline{
+    flex: 40%;
+    margin-right: 10%;
+    /* border: 1px solid pink; */
+    text-align: center;
+}
+
+footer{
+    margin-top: 50px;
+    height: 350px;
+    background-image: linear-gradient(180deg,#180f4a,#090422,black);
+    text-align: center;
+    border-top: 5px solid #ff2978;
+}
+
+.logo-rodape{
+    padding: 100px;
+}
+
+.Priscila{
+    font-family: "Playwrite AU QLD", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    color: white;
+}
+
+.whatsapp{
+    position: fixed;
+    bottom: 5px;
+    left: 5px;
+}
