@@ -1,7 +1,7 @@
-# Um repositório de teste para o Githube em git
+# Esses arquivos contém um trabalho de minha iniciativa
 
-## Objetivo aqui é bem simples, vamos ver como funciona:
+## Objetivo aqui é bem simples, queria fazer algo pra auxiliar alguém:
 
-1. Se der certo vou mandar mru projeto oficial assim via remoto;
-2. Se der errado refaço todo passo-a-passo de novo;
-3. Existem outras opções, mas vamos ver como isso vai funcionar;
+1. Se der certo esse projeto, vou subir ao sewrvidor para estar on;
+2. Se der errado refaço todo passo-a-passo de novo e se alguém puder contribuir agradeço;
+3. Se houver outras opções, me ajude com novas branchs;
